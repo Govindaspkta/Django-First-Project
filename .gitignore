@@ -1,0 +1,17 @@
+# Virtual environment
+env/
+
+# Database
+*.sqlite3
+*.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+.vscode/
+
+# Media and static files (for development)
+media/
